@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env.local
+.env
+.npm-cache/
+
+data/nedvig.local.db
+data/*.log
+data/*.tmp
