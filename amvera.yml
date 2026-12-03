@@ -1,0 +1,13 @@
+meta:
+  environment: node
+  toolchain:
+    name: npm
+    version: 20.18.0
+
+build:
+  additionalCommands: npm run build
+
+run:
+  command: npm run start
+  containerPort: 3001
+  persistenceMount: /data
